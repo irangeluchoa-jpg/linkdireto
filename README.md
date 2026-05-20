@@ -1,0 +1,2 @@
+# linkdireto
+oi
